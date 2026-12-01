@@ -1,7 +1,7 @@
 {
   "round": 2028,
-  "contributors": 5628,
-  "modelsInCurrentRound": 1,
+  "contributors": 5629,
+  "modelsInCurrentRound": 2,
   "lastAggregation": "2026-11-30T14:17:11.103Z",
   "hasGlobalModel": true,
   "globalModelRound": 2027,
@@ -17,5 +17,5 @@
   "version": "3.0.0",
   "scheduled": true,
   "cron": "0 * * * *",
-  "lastUpdated": "2026-12-01T13:00:25.744Z"
+  "lastUpdated": "2026-12-01T14:00:25.962Z"
 }
