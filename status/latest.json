@@ -1,21 +1,21 @@
 {
-  "round": 2032,
-  "contributors": 5641,
-  "modelsInCurrentRound": 2,
-  "lastAggregation": "2026-12-05T12:35:53.786Z",
+  "round": 2033,
+  "contributors": 5642,
+  "modelsInCurrentRound": 0,
+  "lastAggregation": "2026-12-05T15:20:04.740Z",
   "hasGlobalModel": true,
-  "globalModelRound": 2031,
+  "globalModelRound": 2032,
   "github": {
     "enabled": true,
     "pendingRoundLogs": 0,
     "lastError": {
-      "timestamp": "2026-12-04T11:00:44.313Z",
-      "message": "GitHub API error: 409 - {\"message\":\"is at 0031c9788230e1fdab51d8a39689b144dee9f058 but expected 27e9be718540e2d7514a82d1a932b25dd6d6f478\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
+      "timestamp": "2026-12-05T15:20:06.276Z",
+      "message": "GitHub API error: 409 - {\"message\":\"is at 3af2c5d1ef8c16a71b0363957f1a09f191d4b8d6 but expected b17b2835c4ef7f03efce6710d47adeba6a73ea40\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
     }
   },
   "worker": "healthy",
   "version": "3.0.0",
   "scheduled": true,
   "cron": "0 * * * *",
-  "lastUpdated": "2026-12-05T15:00:44.145Z"
+  "lastUpdated": "2026-12-05T16:00:43.598Z"
 }
