@@ -1,21 +1,21 @@
 {
-  "round": 2044,
-  "contributors": 5677,
-  "modelsInCurrentRound": 2,
-  "lastAggregation": "2026-12-15T17:40:43.450Z",
+  "round": 2045,
+  "contributors": 5678,
+  "modelsInCurrentRound": 0,
+  "lastAggregation": "2026-12-16T14:11:41.339Z",
   "hasGlobalModel": true,
-  "globalModelRound": 2043,
+  "globalModelRound": 2044,
   "github": {
     "enabled": true,
     "pendingRoundLogs": 0,
     "lastError": {
-      "timestamp": "2026-12-16T08:01:01.888Z",
-      "message": "GitHub API error: 520 - error code: 520\n"
+      "timestamp": "2026-12-16T14:11:43.506Z",
+      "message": "GitHub API error: 409 - {\"message\":\"is at 6aee3dc92e7f09055e1947c151050d687a9a96d9 but expected 292da26eb4818ed16461d11eca6af60349dbbee3\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\",\"status\":\"409\"}"
     }
   },
   "worker": "healthy",
   "version": "3.0.0",
   "scheduled": true,
   "cron": "0 * * * *",
-  "lastUpdated": "2026-12-16T14:00:44.473Z"
+  "lastUpdated": "2026-12-16T15:00:24.895Z"
 }
