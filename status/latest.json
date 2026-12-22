@@ -1,10 +1,10 @@
 {
-  "round": 2061,
-  "contributors": 5727,
-  "modelsInCurrentRound": 1,
-  "lastAggregation": "2026-12-22T12:53:22.080Z",
+  "round": 2062,
+  "contributors": 5731,
+  "modelsInCurrentRound": 2,
+  "lastAggregation": "2026-12-22T13:02:14.728Z",
   "hasGlobalModel": true,
-  "globalModelRound": 2060,
+  "globalModelRound": 2061,
   "github": {
     "enabled": true,
     "pendingRoundLogs": 0,
@@ -17,5 +17,5 @@
   "version": "3.0.0",
   "scheduled": true,
   "cron": "0 * * * *",
-  "lastUpdated": "2026-12-22T13:00:49.693Z"
+  "lastUpdated": "2026-12-22T14:00:49.538Z"
 }
