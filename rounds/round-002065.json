@@ -37,7 +37,7 @@
   "round": 2065,
   "timestamp": "2026-12-24T18:43:43.092Z",
   "contributors": {
-    "servers": 2,
+    "servers": 2819,
     "submissions": 3
   },
   "mobTypes": [
@@ -164,7 +164,7 @@
     }
   },
   "metadata": {
-    "loggedAt": "2026-12-24T18:43:43.860Z",
+    "loggedAt": "2026-12-24T19:00:00.488Z",
     "source": "federation-coordinator",
     "version": "3.0.0"
   }
